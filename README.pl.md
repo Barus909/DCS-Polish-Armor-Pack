@@ -4,7 +4,7 @@
 
 ![Niedźwiedź, AHS KRAB i Borsuk](images/Glowny.jpg)
 
-Trzy nowoczesne polskie pojazdy do DCS World: bojowe wozy piechoty Borsuk i Niedźwiedź oraz armatohaubica AHS KRAB. Steruje nimi komputer, a z modułem DCS: Combined Arms można nimi samemu jeździć i strzelać.
+Trzy nowoczesne polskie pojazdy do DCS World: bojowe wozy piechoty Borsuk i Niedźwiedź oraz armatohaubica AHS KRAB. Steruje nimi komputer, a z modułem DCS: Combined Arms można nimi samemu jeździć i strzelać. Gdy pojazdami steruje komputer, moduł nie jest potrzebny.
 
 **Wersja 0.9.0 beta.** Coś może jeszcze działać inaczej, niż powinno. Błędy zgłaszaj w zakładce [Issues](https://github.com/Barus909/DCS-Polish-Armor-Pack/issues).
 
@@ -48,23 +48,6 @@ Wszystkie mają animowane wieże, koła i gąsienice, światła, kilka poziomów
 4. Uruchom grę. W edytorze misji pojazdy nazywają się `IFV Borsuk (ZSSW-30)`, `IFV Niedzwiedz (ZSSW-30)` i `SPH KRAB 155mm`.
 
 Aby usunąć pojazd, skasuj jego folder z `Mods\tech`.
-
-## Combined Arms
-
-Moduł nie jest potrzebny, gdy pojazdami steruje komputer. Podane klawisze to domyślne ustawienia gry:
-
-| Czynność | Klawisz |
-| --- | --- |
-| Wsiadanie do wybranego pojazdu | F7, potem prawy Alt + J |
-| Miejsce strzelca | F1 |
-| Miejsce kierowcy | lewy Ctrl + C |
-| Strzał z wybranej broni | lewy przycisk myszy |
-| Karabin (Borsuk, Niedźwiedź) | lewy Shift + lewy przycisk myszy |
-| Przełączanie armaty i karabinu na dachu (AHS KRAB) | Q |
-| Noktowizor kierowcy | N |
-| Termowizja kierowcy | prawy Shift + N |
-
-W AHS KRAB ustaw myszą azymut i odległość, a potem strzelaj z postoju. Celownik strzelca w Borsuku i Niedźwiedziu pochodzi z Bradleya z DCS.
 
 ## Źródła danych
 
