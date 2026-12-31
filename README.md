@@ -4,7 +4,7 @@
 
 ![Niedźwiedź, AHS KRAB and Borsuk](images/Glowny.jpg)
 
-Three modern Polish vehicles for DCS World: the Borsuk and Niedźwiedź infantry fighting vehicles and the AHS KRAB self-propelled howitzer. They work as AI ground units, and with the DCS: Combined Arms module you can drive them and fire their weapons yourself.
+Three modern Polish vehicles for DCS World: the Borsuk and Niedźwiedź infantry fighting vehicles and the AHS KRAB self-propelled howitzer. They work as AI ground units, and with the DCS: Combined Arms module you can drive them and fire their weapons yourself. The module is not needed for AI use.
 
 **Version 0.9.0 beta.** Some things may not work as intended yet. Please report problems in [Issues](https://github.com/Barus909/DCS-Polish-Armor-Pack/issues).
 
@@ -48,23 +48,6 @@ All three have animated turrets, wheels and tracks, working lights, several leve
 4. Start the game. In the mission editor the units are called `IFV Borsuk (ZSSW-30)`, `IFV Niedzwiedz (ZSSW-30)` and `SPH KRAB 155mm`.
 
 To remove a vehicle, delete its folder from `Mods\tech`.
-
-## Combined Arms
-
-The module is not needed for AI use. These are the default DCS key bindings:
-
-| Action | Key |
-| --- | --- |
-| Enter the selected vehicle | F7, then Right Alt + J |
-| Gunner position | F1 |
-| Driver position | Left Ctrl + C |
-| Fire the selected weapon | Left mouse button |
-| Machine gun (Borsuk, Niedźwiedź) | Left Shift + left mouse button |
-| Switch between howitzer and roof machine gun (AHS KRAB) | Q |
-| Driver night vision | N |
-| Driver thermal camera | Right Shift + N |
-
-In the AHS KRAB, set azimuth and range with the mouse and fire when stationary. The gunner sight in the Borsuk and Niedźwiedź is the DCS Bradley sight.
 
 ## Data sources
 
